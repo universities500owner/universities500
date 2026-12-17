@@ -1,26 +1,25 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T15:44:08Z",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-17T01:55:41Z",
+ "today": "2026-12-17",
  "stats": {
-  "items": 702,
+  "items": 705,
   "byCountry": {
-   "canada": 24,
-   "france": 115,
-   "germany": 217,
+   "canada": 23,
+   "france": 127,
+   "germany": 203,
    "ireland": 4,
-   "netherlands": 75,
-   "new-zealand": 1,
-   "singapore": 6,
-   "sweden": 22,
+   "netherlands": 89,
+   "singapore": 5,
+   "sweden": 23,
    "uae": 2,
-   "uk": 27,
-   "usa": 209
+   "uk": 26,
+   "usa": 203
   },
   "bySource": {
-   "arbeitnow": 395,
-   "greenhouse": 219,
-   "jobtech": 22,
+   "arbeitnow": 406,
+   "greenhouse": 210,
+   "jobtech": 23,
    "lever": 66
   },
   "boardsRead": 128,
@@ -109,23 +108,6 @@
    "detail": 1
   },
   {
-   "id": "3689e0840fc7",
-   "title": "Data Engineer Intern (Summer 2027)",
-   "org": "Lyft",
-   "city": "Toronto",
-   "country": "canada",
-   "kind": "Internship",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
-   "source": "greenhouse",
-   "board": "lyft",
-   "posted": "2026-09-11",
-   "ref": "8797376002",
-   "firstSeen": "2026-11-14",
-   "team": "Early Talent",
-   "detail": 1,
-   "misses": 1
-  },
-  {
    "id": "d923c115e826",
    "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
    "org": "Lyft",
@@ -187,7 +169,8 @@
    "ref": "8767710002",
    "firstSeen": "2026-11-14",
    "team": "Early Talent",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "3372ad1aaedf",
@@ -351,7 +334,8 @@
    "firstSeen": "2026-11-17",
    "team": "5002 Sinclair R&D",
    "pay": "USD 60,008 / day",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "ad463606a77b",
@@ -528,7 +512,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Engineering",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "401b614fd51e",
@@ -542,7 +527,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Associates",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "20a7bf592223",
@@ -557,6 +543,20 @@
    "posted": "2026-12-15",
    "team": "Sales 🇫🇷",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "e98921c3b48b",
+   "title": "Product & AI Operations Intern",
+   "org": "Alma",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alma/product-ai-operations-intern-paris-155109",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Product",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5bba19cc6aa7",
@@ -601,64 +601,18 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "d393e7033ecf",
-   "title": "Stage - Assistant.e Chef de Produit Souliers, Sneakers et Autres Accessoires H/F",
+   "id": "5edebf21b554",
+   "title": "Stage - Assistant.e Social Media H/F",
    "org": "AMI PARIS",
    "city": "Paris",
    "country": "france",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-souliers-sneakers-et-autres-accessoires-h-f-paris-180956",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-social-media-h-f-paris-322883",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Collection",
-   "firstSeen": "2026-12-11",
-   "misses": 1
-  },
-  {
-   "id": "2cd5d2beb5c6",
-   "title": "Stage - Assistant.e de Production PAP H/F",
-   "org": "AMI PARIS",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-de-production-pap-h-f-paris-79209",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Production",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "ad18f4a754af",
-   "title": "Stage - Assistant.e Formation Retail H/F",
-   "org": "AMI PARIS",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-formation-retail-h-f-paris-336002",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Retail",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "bbdfd816d542",
-   "title": "Stage - E-merchandising Performance Assistant H/F",
-   "org": "AMI PARIS",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-e-merchandising-performance-assistant-h-f-paris-39022",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Ecommerce",
-   "firstSeen": "2026-12-11",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Marketing",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "06b30e43aaef",
@@ -731,6 +685,34 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "a8fd0213e4f4",
+   "title": "Intern - Digital Art Director - Paris",
+   "org": "Artefact",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-458003",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Studio",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "693e1f7ad828",
+   "title": "Intern - Digital Art Director - Paris",
+   "org": "Artefact",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-213158",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Studio",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "7c8160bd9e18",
    "title": "Stage de fin d'études - AI Engineer H/F - Paris",
    "org": "AVISIA",
@@ -757,21 +739,6 @@
    "posted": "2026-12-11",
    "team": "Stages",
    "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "8878829d11fa",
-   "title": "AI Quality & Evaluation Intern",
-   "org": "Backmarket",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "INTERNSHIPS",
-   "firstSeen": "2026-12-08",
-   "misses": 1
   },
   {
    "id": "5cc1c49e4ae4",
@@ -815,8 +782,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Value Engineering",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "d850c447fae8",
@@ -830,8 +796,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "2f1831b5a09a",
@@ -859,8 +824,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "2aba0927170e",
@@ -874,8 +838,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "c62be36699ae",
@@ -889,8 +852,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "bb84d7927f87",
@@ -904,8 +866,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "a54ce88e4a6d",
@@ -933,8 +894,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Recherche",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "3fa872723883",
@@ -948,21 +908,7 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Mergers & Acquisitions",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "28dfc2b8ddfe",
-   "title": "Customer Success Performance Intern",
-   "org": "Cxg",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/cxg/customer-success-performance-intern-paris-142816",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Luxury Goods & Jewelry",
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-09",
    "misses": 1
   },
   {
@@ -1008,7 +954,8 @@
    "source": "arbeitnow",
    "board": "germany",
    "posted": "2026-12-09",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "4ee27fd02ca9",
@@ -1038,8 +985,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "New Verticals France",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "7cbde507be90",
@@ -1053,8 +999,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Business Functions",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "b5fbb045f67d",
@@ -1069,6 +1014,20 @@
    "posted": "2026-12-12",
    "team": "Business Functions",
    "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "dc6191b81306",
+   "title": "Data Analyst Intern (6 months - Internship only)",
+   "org": "Equativ",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/equativ/data-analyst-intern-6-months-internship-only-paris-282949",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Analytics",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "587472969c3a",
@@ -1110,7 +1069,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Direction Générale",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "20de109fd19d",
@@ -1152,8 +1112,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Public Relations",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "8072fecba201",
@@ -1167,8 +1126,133 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Media",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "7f01ce78c462",
+   "title": "Stage - Financial Planning & Analysis (H/F)",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-financial-planning-analysis-h-f-coquelles-201417",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Corporate - Services Supports",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f22b9d630190",
+   "title": "Stage de découverte - Administration / Finance / Juridique",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-administration-finance-juridique-coquelles-20160",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage de découverte (jusqu'à 3 semaines)",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "1ded50959178",
+   "title": "Stage de découverte - Informatique / Méthodes / Communication",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-informatique-methodes-communication-coquelles-109751",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage de découverte (jusqu'à 3 semaines)",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "477c1b2eddf5",
+   "title": "Stage de découverte - Service Client / Prévention / Logistique",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-service-client-prevention-logistique-coquelles-429291",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage de découverte (jusqu'à 3 semaines)",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "4519e402d34b",
+   "title": "Stage de découverte - Technique - Maintenance / Ingénierie / Contrôle - Qualité",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-technique-maintenance-ingenierie-controle-qualite-coquelles-35782",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage de découverte (jusqu'à 3 semaines)",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "037d590c93bb",
+   "title": "Stage opérationnel - Administration / Finance / Juridique",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-administration-finance-juridique-coquelles-137427",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage opérationnel (De 4 à 7 semaines inclus",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "4168a2950e17",
+   "title": "Stage opérationnel - Informatique / Méthodes / Communication",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-informatique-methodes-communication-coquelles-131117",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage opérationnel (De 4 à 7 semaines inclus",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "b001f80212e3",
+   "title": "Stage opérationnel - Service Client / Prévention / Logistique",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-service-client-prevention-logistique-coquelles-155378",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage opérationnel (De 4 à 7 semaines inclus",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "19ae0bcab7dd",
+   "title": "Stage opérationnel - Technique - Maintenance / Ingénierie / Contrôle - Qualité",
+   "org": "Getlink",
+   "city": "Coquelles",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-technique-maintenance-ingenierie-controle-qualite-coquelles-33547",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Eurotunnel FR - Stage opérationnel (De 4 à 7 semaines inclus",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "c795b7ee062e",
@@ -1231,19 +1315,18 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "edb57a8490d4",
-   "title": "R&D Computer Vision Intern",
-   "org": "Inbolt.com",
-   "city": "Paris",
+   "id": "ca11fd2e28b2",
+   "title": "Offre de stage - Valorisation broyats composites fin de vie dans la formulation d’un béton",
+   "org": "Institut Mines-Télécom",
+   "city": "Douai",
    "country": "france",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/rd-computer-vision-intern-paris-405967",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/offre-de-stage-valorisation-broyats-composites-fin-de-vie-dans-la-formulation-dun-beton-douai-98068",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Engineering",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Matériaux à haute performance et éco-matériaux",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "042b0ad6a3f9",
@@ -1274,6 +1357,48 @@
    "firstSeen": "2026-12-12"
   },
   {
+   "id": "e17bd31692da",
+   "title": "Stage de fin d’études / Master 2 Conception d’un nouveau capteur solaire à absorption volumique par nanofluide plasmonique avec échangeur im",
+   "org": "Institut Mines-Télécom",
+   "city": "DUNKERQUE",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/stage-de-fin-detudes-master-2-conception-dun-nouveau-capteur-solaire-a-absorption-volumique-par-nanofluide-plasmonique-avec-echangeur-immerge-dunk-278581",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Energies renouvelables et ressources",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ec885d3d3962",
+   "title": "Stage de fin d’études / Master 2 Optimisation thermo-hydraulique d’un tube absorbeur à passage annulaire torsadé pour un capteur solaire cyl",
+   "org": "Institut Mines-Télécom",
+   "city": "DUNKERQUE",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/stage-de-fin-detudes-master-2-optimisation-thermo-hydraulique-dun-tube-absorbeur-a-passage-annulaire-torsade-pour-un-capteur-solaire-cylindro-para-459584",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Energies renouvelables et ressources",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "77064197a7c4",
+   "title": "Stage de Master 2 / ICM - Modélisation SPH des systèmes multiphysiques - 6 mois",
+   "org": "Institut Mines-Télécom",
+   "city": "SAINT ETIENNE",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/stage-de-master-2-icm-modelisation-sph-des-systemes-multiphysiques-6-mois-saint-etienne-478534",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Génie des procédés",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "b6258e13dfd5",
    "title": "Stage de recherche Master 2 Habitat traditionnel en terre, source d’inspiration pour un développement durable : étude de l’architecture ksou",
    "org": "Institut Mines-Télécom",
@@ -1298,7 +1423,8 @@
    "source": "arbeitnow",
    "board": "germany",
    "posted": "2026-12-09",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "3658aa0bb083",
@@ -1312,8 +1438,7 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Communication et Marketing",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "1f6556970c00",
@@ -1327,36 +1452,7 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Communication et Marketing",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "dc33f8960f6b",
-   "title": "Business Developer - Stage 6 mois",
-   "org": "Intersektion",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intersektion/business-developer-stage-6-mois-paris-436966",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Business Development",
-   "firstSeen": "2026-12-11",
-   "misses": 1
-  },
-  {
-   "id": "ee9273b68c29",
-   "title": "Développeur Full Stack || Station F",
-   "org": "Intersektion",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intersektion/developpeur-full-stack-station-f-paris-313575",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Software Development",
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-09",
    "misses": 1
   },
   {
@@ -1371,7 +1467,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Retail Expérience - Projets Spéciaux",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "a1693dc968af",
@@ -1385,7 +1482,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "PR & Communication",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "f6725c11f57c",
@@ -1399,7 +1497,36 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "PR & Communication",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "8115125e8694",
+   "title": "Stage - Business developer (F/H)",
+   "org": "Kickmaker",
+   "city": "Grenoble",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kickmaker/stage-business-developer-f-h-grenoble-136179",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Sales",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f4865c1346ed",
+   "title": "Community Manager H/F stage",
+   "org": "Le Média Positif SAS",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/le-media-positif-sas/community-manager-h-f-stage-copier-paris-58695",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Social Media Manager",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "b3151d2d2b1a",
@@ -1427,7 +1554,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Tech",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "53b4ad370585",
@@ -1455,7 +1583,22 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Founders",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "d0c8e2935597",
+   "title": "Stage - Chief of Staff / Founders Associate",
+   "org": "Matera",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/matera/stage-chief-of-staff-founders-associate-paris-364747",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Founders",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "c6a2ffbfff20",
@@ -1469,7 +1612,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Marketing",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "94df2b7044e2",
@@ -1483,7 +1627,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Customer Success",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "4673b08e0770",
@@ -1497,7 +1642,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Sales",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "2145806dba4d",
@@ -1511,7 +1657,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Sales",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "04813cc9678f",
@@ -1525,7 +1672,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Marketing",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "eacabb1a3949",
@@ -1539,7 +1687,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Pôle Tech",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "01685ef46718",
@@ -1556,23 +1705,6 @@
    "firstSeen": "2026-11-26",
    "team": "G&A",
    "detail": 1
-  },
-  {
-   "id": "315ab502a7df",
-   "title": "Solution Consultant Intern",
-   "org": "Mirakl",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6219180004",
-   "source": "greenhouse",
-   "board": "mirakl",
-   "posted": "2026-10-07",
-   "ref": "6219180004",
-   "firstSeen": "2026-11-18",
-   "team": "Customer Success",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "facc1ae5fd54",
@@ -1602,7 +1734,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Technology Consulting",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "48bfe5ab9204",
@@ -1616,7 +1749,8 @@
    "board": "germany",
    "posted": "2026-12-12",
    "team": "Flexibilité",
-   "firstSeen": "2026-12-12"
+   "firstSeen": "2026-12-12",
+   "misses": 1
   },
   {
    "id": "487317f887aa",
@@ -1716,8 +1850,21 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Apparel & Fashion",
-   "firstSeen": "2026-12-10",
-   "misses": 1
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "bba23b582b85",
+   "title": "Internship – Product Designer Intern (stage de fin d'études)",
+   "org": "sifflet",
+   "city": "",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sifflet/internship-product-designer-intern-stage-de-fin-detudes-france-490035",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Product",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "bc6d85ff23f9",
@@ -1745,7 +1892,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Operations",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "886083fd4616",
@@ -1759,7 +1907,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Operations",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "c2e3764e27f0",
@@ -1801,7 +1950,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Supply",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "332f0509bd4f",
@@ -1831,20 +1981,6 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Consumer",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "d7a9e29ee564",
-   "title": "TPS Intern",
-   "org": "The Exploration Company",
-   "city": "Bordeaux",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tps-intern-bordeaux-45542",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Engineering",
    "firstSeen": "2026-12-08",
    "misses": 1
   },
@@ -1860,21 +1996,7 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "CRM",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "baf51b66ab17",
-   "title": "Stagiaire assistant RC",
-   "org": "Totemia",
-   "city": "Paris",
-   "country": "france",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.fr/jobs/companies/totemia/stagiaire-assistant-rc-paris-372802",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Customer Service",
-   "firstSeen": "2026-12-01",
+   "firstSeen": "2026-12-08",
    "misses": 1
   },
   {
@@ -1889,7 +2011,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "803345e2fb69",
@@ -1918,6 +2041,20 @@
    "posted": "2026-12-14",
    "team": "Growth",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "4a3f6686db8b",
+   "title": "Growth Associate - Playable Ads strategy (End-of-study internship)",
+   "org": "Voodoo",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-associate-playable-ads-strategy-end-of-study-internship-paris-238870",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Growth",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "32d33fe45cf6",
@@ -1987,7 +2124,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Marketing",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "9c5396f42eda",
@@ -2029,7 +2167,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Client Teams",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "91d39c9c874a",
@@ -2057,7 +2196,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Media Management & Delivery",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "ef7bd1d2dc90",
@@ -2085,7 +2225,22 @@
    "board": "germany",
    "posted": "2026-12-12",
    "team": "Media Management & Delivery",
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "misses": 1
+  },
+  {
+   "id": "3f493359ca6b",
+   "title": "Assistant(e) contrôle de gestion client F/H - Stage / Alternance",
+   "org": "Wundermanthompson",
+   "city": "Paris",
+   "country": "france",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.fr/jobs/companies/wundermanthompson/assistante-controle-de-gestion-client-f-h-stage-alternance-paris-307337",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Early Careers & Internships",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "58c1d5701523",
@@ -2128,37 +2283,22 @@
    "posted": "2026-12-14",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "ea3ac6b3f0a7",
-   "title": "Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d)",
-   "org": "1KOMMA5˚",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-10",
-   "team": "Business Intelligence",
-   "firstSeen": "2026-12-10",
+   "firstSeen": "2026-12-15",
    "misses": 1
   },
   {
-   "id": "42b5b86a6c7c",
-   "title": "Werkstudent:in Recruiting (m/w/d)",
-   "org": "Aclue GmbH",
-   "city": "Hamburg",
+   "id": "4ef24c1cc872",
+   "title": "Praktikant / Werkstudent (m/w/d) Projektmanagement Industrial Automation and Robotic Application",
+   "org": "Agilerobotsse",
+   "city": "Munich",
    "country": "germany",
    "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/aclue-gmbh/werkstudentin-recruiting-hamburg-396557",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/praktikant-werkstudent-projektmanagement-industrial-automation-and-robotic-application-munich-bavaria-245136",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Recruitment and Selection",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Industrial Automation & Robotic Applications",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5d18ded00331",
@@ -2175,6 +2315,20 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "09ed8dfb8a38",
+   "title": "Werkstudent:in",
+   "org": "Akari Capital",
+   "city": "Frankfurt",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/akari-capital/werkstudentin-frankfurt-am-main-348007",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Asset",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "c48fd1f43f27",
    "title": "Founder's Associate",
    "org": "alago",
@@ -2186,7 +2340,36 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Business Operations",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "35c95807e3b5",
+   "title": "Werkstudent:in Marketing & Social Media (m/w/d)",
+   "org": "Alarm Dispatcher Systems GmbH",
+   "city": "Dresden",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/alarm-dispatcher-systems-gmbh/werkstudentin-marketing-social-media-dresden-445517",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Social Media Manager",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "1ea33b1ffc6f",
+   "title": "Werkstudent:in Projektmanagement (m/w/d)",
+   "org": "Alarm Dispatcher Systems GmbH",
+   "city": "Dresden",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/alarm-dispatcher-systems-gmbh/werkstudentin-projektmanagement-dresden-61493",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Project Management",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "a76048e6708f",
@@ -2214,110 +2397,22 @@
    "board": "germany",
    "posted": "2026-12-12",
    "team": "Marketing",
-   "firstSeen": "2026-12-12"
+   "firstSeen": "2026-12-12",
+   "misses": 1
   },
   {
-   "id": "b7de43eb49a7",
-   "title": "Marketing Working Student (f/m/d)",
-   "org": "Apaleo",
+   "id": "fbfc0e5cccca",
+   "title": "CEO Office Intern",
+   "org": "Ark Software GmbH",
    "city": "Munich",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/apaleo/marketing-working-student-munich-9591",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
-   "id": "141a90ea24bf",
-   "title": "Office Management & Events Working Student (f/m/d)",
-   "org": "Apaleo",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/apaleo/office-management-events-working-student-munich-495281",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
-   "id": "3aac152e6c02",
-   "title": "Founder's Associate - Working Student (m/w/d)",
-   "org": "ARCHIVE GmbH",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Business Operations",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "f1a7fee7f85c",
-   "title": "Werkstudent (w/m/d) - im Bereich Elektro-, Automations- und Leittechnik",
-   "org": "ARCUS Planung + Beratung Bauplanungsgesellschaft mbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-im-bereich-elektro-automations-und-leittechnik-berlin-415665",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Umwelt & Verfahrenstechnik",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "e83524ca7ea6",
-   "title": "Werkstudent (w/m/d) Gebäudetechnik / TGA",
-   "org": "ARCUS Planung + Beratung Bauplanungsgesellschaft mbH",
-   "city": "Cottbus",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-gebaudetechnik-tga-cottbus-69388",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Umwelt & Verfahrenstechnik",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "1450c957364b",
-   "title": "Werkstudent im Bereich Projektakquise und Vertragsmanagement",
-   "org": "ARCUS Planung + Beratung Bauplanungsgesellschaft mbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-im-bereich-projektakquise-und-vertragsmanagement-berlin-44198",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Umwelt & Verfahrenstechnik",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "5dd12cd3c2a3",
-   "title": "Internship – Founders' Associate (m/f/d)",
-   "org": "Atrya",
-   "city": "Berlin",
    "country": "germany",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-493435",
+   "url": "https://www.arbeitnow.com/jobs/companies/ark-software-gmbh/founders-associate-intern-munich-93423",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
+   "posted": "2026-12-15",
    "team": "Business Operations",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "99dd5be6a37d",
@@ -2373,7 +2468,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Customer Service",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "4f63a7c93ad3",
@@ -2388,7 +2484,8 @@
    "posted": "2026-12-09",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "9d36c7daf7a6",
@@ -2485,7 +2582,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Product & Engineering",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "b92ef50a4ba4",
@@ -2515,49 +2613,60 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "8dd106135bb4",
-   "title": "Werkstudent (m/w/d) - Controlling",
-   "org": "Bredehorst Clinical Medical Management",
-   "city": "Düsseldorf",
+   "id": "ae7233a33fbf",
+   "title": "Founder's Associate (m/w/d) Unternehmensnachfolge · Pflichtpraktikum in Vollzeit",
+   "org": "BRLN",
+   "city": "Munich",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-controlling-dusseldorf-414795",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/brln/founders-associate-unternehmensnachfolge-pflichtpraktikum-in-vollzeit-munich-290657",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Controlling",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Business Operations",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "7752efd075cd",
-   "title": "Werkstudent IT-Support & Automatisierung (m/w/d)",
-   "org": "Bremer Tresor GmbH",
-   "city": "Bremen",
+   "id": "8e34279b189a",
+   "title": "Founder's Associate (m/w/d) Unternehmensnachfolge · Werkstudent",
+   "org": "BRLN",
+   "city": "Munich",
    "country": "germany",
    "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/bremer-tresor-gmbh/werkstudent-it-support-automatisierung-bremen-393891",
+   "url": "https://www.arbeitnow.com/jobs/companies/brln/founders-associate-unternehmensnachfolge-werkstudent-munich-268589",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Helpdesk",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Business Operations",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "aef4530df1e5",
-   "title": "GTM Internship (m/w/d)",
+   "id": "b0de8f458810",
+   "title": "Praktikum Finanzen (m/f/d)",
    "org": "Buena",
    "city": "Berlin",
    "country": "germany",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/buena/growth-engineer-berlin-59082",
+   "url": "https://www.arbeitnow.com/jobs/companies/buena/praktikum-finanzen-berlin-270716",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-09",
-   "team": "Online Marketing",
-   "firstSeen": "2026-12-03",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Finance",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f82edd392360",
+   "title": "Werkstudent (m/w/d) Recruiting Burgermeister",
+   "org": "Burgermeister",
+   "city": "Berlin",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/burgermeister/werkstudent-recruiting-burgermeister-berlin-325644",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Recruitment and hr",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "7131c013b147",
@@ -2627,7 +2736,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-04",
+   "misses": 1
   },
   {
    "id": "241874ffa86c",
@@ -2718,6 +2828,20 @@
    "firstSeen": "2026-12-10"
   },
   {
+   "id": "090cbba810ed",
+   "title": "Working Student CEO Office (m/f/d)",
+   "org": "Codesphere",
+   "city": "Karlsruhe",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Business & Operations",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "d41feb1274d3",
    "title": "Werkstudent:in Content Marketing (m/w/d)",
    "org": "Coffee Circle",
@@ -2746,36 +2870,6 @@
    "firstSeen": "2026-12-13"
   },
   {
-   "id": "c917531841be",
-   "title": "Private Equity Intern (m/f/d) from April 2027",
-   "org": "Comitis Capital",
-   "city": "Frankfurt",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/comitis-capital/private-equity-intern-from-april-2027-frankfurt-am-main-190549",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Asset",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "786eb54ea7dd",
-   "title": "Praktikant (m/w/d) Multi-Agent Orchestration & AI Engineering",
-   "org": "Concept Reply GmbH",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/concept-reply-gmbh/praktikant-multi-agent-orchestration-ai-engineering-munich-142658",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Data Scientist",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "dd6b617db8cd",
    "title": "Werkstudent Wirtschaftsinformatik / IT (m/w/d) - 20h/Woche",
    "org": "Conesso",
@@ -2790,21 +2884,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "03e11a5a6694",
-   "title": "Entrepreneur in Residence | Working Student (m/w/d)",
-   "org": "CONROO GmbH",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/entrepreneur-in-residence-working-student-munich-247309",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Business Development",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "b4844766b1f2",
    "title": "Werkstudent Sales- und Produktmanagement (m/w/d)",
    "org": "CURRENTA GRUPPE",
@@ -2817,6 +2896,20 @@
    "posted": "2026-12-14",
    "team": "CUR - SIT - Analytik",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "40126ed96b45",
+   "title": "Working Student (m/w/d) – AI Developer",
+   "org": "Cyber Insight GmbH",
+   "city": "Leipzig",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Data Scientist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "b338e63f7925",
@@ -2907,21 +3000,6 @@
    "firstSeen": "2026-12-13"
   },
   {
-   "id": "083c4099c9b3",
-   "title": "Werkstudent (m/w/d) RPA-Automatisierung im Marketing | Teilzeit | Remote oder Hybrid",
-   "org": "DIU MarTech Solutions GmbH",
-   "city": "Hamburg",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/diu-martech-solutions-gmbh/werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Software Development",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "4b9a2a99e959",
    "title": "Werkstudent (m/w/d) Sales – Healthcare SaaS",
    "org": "DMRZ",
@@ -2934,6 +3012,34 @@
    "posted": "2026-12-15",
    "team": "Sales",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "61ac3471dd04",
+   "title": "Founder's Associate Intern: Growth & Sales (m/w/d)",
+   "org": "Doctario GmbH",
+   "city": "Munich",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Business Development",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "103629f1a02b",
+   "title": "Software Engineering Intern: AI & Fullstack (m/w/d)",
+   "org": "Doctario GmbH",
+   "city": "Munich",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Software Development",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "eadf521272bb",
@@ -2989,7 +3095,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Customer Service",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "02e04f9d816a",
@@ -3004,21 +3111,6 @@
    "posted": "2026-12-15",
    "team": "Business Development",
    "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "06fe0f3db47b",
-   "title": "Praktikum Energieberatung/Erneuerbare Energien (m/w/d)",
-   "org": "Effizienzpioniere GmbH",
-   "city": "Stuttgart",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/effizienzpioniere-gmbh/praktikum-energieberatung-erneuerbare-energien-stuttgart-16896",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Power Engineering and Environmental Engineering",
-   "firstSeen": "2026-12-08",
-   "misses": 1
   },
   {
    "id": "449be497b630",
@@ -3106,19 +3198,46 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "4ae2a04b754d",
-   "title": "Operations Koordination - Werkstudent (m/w/d)",
-   "org": "Enter by baupal GmbH",
+   "id": "abd52c12df2d",
+   "title": "Low Code Engineering Intern (f/m/x)",
+   "org": "Enpal",
    "city": "Berlin",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/enter-by-baupal-gmbh/operations-koordination-werkstudent-berlin-195277",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/low-code-engineering-intern-berlin-454281",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Customer Service",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Sales",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ecf440cdd00e",
+   "title": "Venture Engineering Intern (f/m/x)",
+   "org": "Enpal",
+   "city": "Berlin",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Sales",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "108b34dd0ae4",
+   "title": "Praktikum AI Software Engineer im eCommerce (m/w/d)",
+   "org": "Epic Brands GmbH",
+   "city": "Berlin",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/epic-brands-gmbh/praktikum-ai-software-engineer-im-ecommerce-berlin-347441",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Software Development",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "44ca4a507ca3",
@@ -3186,9 +3305,23 @@
    "url": "https://www.arbeitnow.com/jobs/companies/fc-viktoria-1889-berlin-frauen-fussball-gmbh/praktikum-business-development-berlin-442396",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-10",
+   "posted": "2026-12-16",
    "team": "Business Development",
    "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "9c4cdacf1f46",
+   "title": "Support Operations Intern – Automation & AI (m/w/d)",
+   "org": "FINN",
+   "city": "Munich",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/support-operations-intern-automation-ai-munich-118439",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-17",
+   "team": "Customer Service",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "284dd928867e",
@@ -3229,7 +3362,8 @@
    "source": "arbeitnow",
    "board": "germany",
    "posted": "2026-12-08",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "cf818eff8fa4",
@@ -3244,6 +3378,48 @@
    "posted": "2026-12-14",
    "team": "Social Media Manager",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "7b974a493d69",
+   "title": "Working Student - AI Enablement (f/m/d)",
+   "org": "Focused",
+   "city": "Darmstadt",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/working-student-ai-enablement-darmstadt-205677",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Corporate Affairs",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f7ed05ac46aa",
+   "title": "Working Student - Government Relations (f/m/d)",
+   "org": "Focused",
+   "city": "Darmstadt",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/working-student-government-relations-darmstadt-488275",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Corporate Affairs",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "269df6d721a2",
+   "title": "Working Student - Public Affairs & Events (f/m/d)",
+   "org": "Focused",
+   "city": "Darmstadt",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/working-student-public-affairs-events-darmstadt-135904",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Corporate Affairs",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "bb4e574e3bcf",
@@ -3285,7 +3461,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "6fdd16a5b52f",
@@ -3313,7 +3490,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Software Development",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "8bc23996b90e",
@@ -3341,36 +3519,7 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Mergers & Acquisitions",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "d79e6714e366",
-   "title": "Content Creator (m/w/d) - Mini Job / Werkstudent",
-   "org": "Gusti Leder GmbH",
-   "city": "Rostock",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/content-creator-mini-job-werkstudent-rostock-226869",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Marketing",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
-   "id": "64784f439031",
-   "title": "Verkäuferin (m/w/d) - Werkstudent",
-   "org": "Gusti Leder GmbH",
-   "city": "Passau",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-passau-146198",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Stores",
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-08",
    "misses": 1
   },
   {
@@ -3388,34 +3537,32 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "c543cae79a57",
-   "title": "Werkstudentin (m/w/d) im Sekretariat / Office Management",
-   "org": "Gusti Leder GmbH",
-   "city": "Rostock",
+   "id": "83f566fed315",
+   "title": "LET'S GROW TOGETHER! Pflicht-Praktikant:in (m/w/d) - BWL, Marketing, E-Commerce für SoSe '27",
+   "org": "HANS Brainfood GmbH",
+   "city": "Regensburg",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudentin-im-sekretariat-office-management-rostock-278907",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/lets-grow-together-pflicht-praktikantin-bwl-marketing-e-commerce-fur-ws-26-27-regensburg-112072",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Backoffice",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Online Marketing",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "b75e44bca451",
-   "title": "Technischer Werkstudent (m/w/d)",
-   "org": "helpcheck",
-   "city": "Düsseldorf",
+   "id": "c71604b3ab6f",
+   "title": "LET'S GROW TOGETHER! Pflicht-Praktikant:in (m/w/d) - Qualitätsmanagement & Produktentwicklung SS '27",
+   "org": "HANS Brainfood GmbH",
+   "city": "Regensburg",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/helpcheck/technischer-werkstudent-dusseldorf-358016",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/lets-grow-together-pflicht-praktikantin-qualitatsmanagement-produktentwicklung-fur-ws-26-27-regensburg-161705",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Quality Assurance",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Quality Management",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "3c55ee9bc99a",
@@ -3432,21 +3579,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "cfa623f74bcb",
-   "title": "Werkstudent Marketing (m/w/d)",
-   "org": "HKK Bionics GmbH",
-   "city": "Ulm",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/hkk-bionics-gmbh/werkstudent-marketing-ulm-305397",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Marketing Assistant",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "a253694c5a40",
    "title": "Werkstudent Social Media & Content Creation (m/w/d)",
    "org": "hyfoods GbR",
@@ -3458,7 +3590,22 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
+  },
+  {
+   "id": "c836fefc8613",
+   "title": "Founder's Associate Intern (m/f/d)",
+   "org": "inca",
+   "city": "Berlin",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/inca/founders-associate-intern-berlin-356450",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Business Operations",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "f731726ca2b7",
@@ -3472,7 +3619,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "e05a2f72ce92",
@@ -3486,7 +3634,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Media",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "2a147eed93ba",
@@ -3517,19 +3666,47 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "54aeca5103d7",
-   "title": "Founders Associate Intern (Commercial) - m/f/d",
-   "org": "Joy_",
+   "id": "d1980732f992",
+   "title": "Praktikum Wirtschaftsinformatik – KI & Software (m/w/d)",
+   "org": "KassenKompass GmbH",
    "city": "Berlin",
    "country": "germany",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/joy/founders-associate-intern-commercial-berlin-366788",
+   "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business Development",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Remote",
+   "mode": "Remote",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "26df147ce885",
+   "title": "IT Working Student",
+   "org": "Kertos",
+   "city": "Munich",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-311968",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Product & Tech",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "4a9804168b92",
+   "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+   "org": "Kevin Kehr",
+   "city": "Hamburg",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Finance",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5ce65d3c7940",
@@ -3546,21 +3723,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "e4b565a43876",
-   "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-   "org": "Kevin Kehr",
-   "city": "Hamburg",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-450150",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Finance",
-   "firstSeen": "2026-12-11",
-   "misses": 1
-  },
-  {
    "id": "8fd3564185a3",
    "title": "Werkstudent Marketing Streaming-Plattform K+ (m/w/d)",
    "org": "Klassik Radio",
@@ -3572,7 +3734,23 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "CRM",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "ad4711325c99",
+   "title": "Praktikum Marketing & Growth (m/w/d)",
+   "org": "KLUUU",
+   "city": "Cologne",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/kluuu/praktikum-marketing-growth-cologne-265038",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Remote",
+   "mode": "Remote",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "21c345cfaa06",
@@ -3586,7 +3764,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Data Scientist",
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-12-03",
+   "misses": 1
   },
   {
    "id": "db22aad93ffa",
@@ -3600,7 +3779,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Business Operations",
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-12-03",
+   "misses": 1
   },
   {
    "id": "a60f05e71840",
@@ -3614,7 +3794,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "98137fdb5fae",
@@ -3628,6 +3809,19 @@
    "board": "germany",
    "posted": "2026-12-15",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "68575790dde3",
+   "title": "Werkstudent (m/w/d)",
+   "org": "KULT | OLYMP & HADES",
+   "city": "Potsdam",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/kult-olymp-hades/werkstudent-potsdam-246618",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "ed3aae8ef739",
@@ -3658,6 +3852,20 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "332672301fc5",
+   "title": "Praktikum im Online Marketing",
+   "org": "Lebepur",
+   "city": "Berlin",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/lebepur/praktikum-im-online-marketing-berlin-477194",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Social Media Manager",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "f781554aa407",
    "title": "Werkstudent KI & Automation (m/w/d)",
    "org": "LEHMANN HUEBER Immobilien",
@@ -3669,7 +3877,8 @@
    "board": "germany",
    "posted": "2026-12-11",
    "team": "Software Development",
-   "firstSeen": "2026-12-11"
+   "firstSeen": "2026-12-11",
+   "misses": 1
   },
   {
    "id": "3a54a7c4884c",
@@ -3739,7 +3948,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Implementation",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "a5300a24a615",
@@ -3785,19 +3995,19 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "3d81ef7f67f4",
-   "title": "Werkstudent (m/w/d) Technische Dokumentation (BU1)",
-   "org": "Live Reply GmbH",
-   "city": "Düsseldorf",
+   "id": "43fd81438eff",
+   "title": "Werkstudent Channel Management französische YouTube-Channel (m/w/d)",
+   "org": "Little Dot Studios Deutschland",
+   "city": "Berlin",
    "country": "germany",
    "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/live-reply-gmbh/werkstudent-technische-dokumentation-bu1-dusseldorf-295210",
+   "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/studentische-hilfskraft-youtube-channel-management-berlin-89612",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Technical Documentation",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Remote",
+   "mode": "Remote",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5843fa589331",
@@ -3811,7 +4021,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "System and Network Administration",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "312997f03bfc",
@@ -3828,21 +4039,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "eaf76bdaa6b0",
-   "title": "Finance Intern",
-   "org": "Lyceum",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-intern-berlin-86289",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Finance",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "bcd2073b9abb",
    "title": "Werkstudent HR & Recruiting (m/w/d)",
    "org": "Machineseeker Group GmbH",
@@ -3854,7 +4050,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Recruitment and Selection",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "2bbcbb6a25bf",
@@ -3868,7 +4065,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Software Development",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "358569bc4afe",
@@ -3899,37 +4097,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "1594d0fd5342",
-   "title": "Werkstudent Online Events & Support - remote (m/w/d)",
-   "org": "meetyoo conferencing GmbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Remote",
-   "mode": "Remote",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
-   "id": "74c75ba7cc90",
-   "title": "GTM - Founder's Associate Intern - Vertical AI Startup",
-   "org": "MeisterPfad",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/meisterpfad/gtm-founders-associate-intern-vertical-ai-startup-berlin-55527",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business Operations",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "250225909b99",
    "title": "Growth Associate (Intern)",
    "org": "Melotech",
@@ -3941,7 +4108,22 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Marketing & Sales",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "87e6df697621",
+   "title": "Werkstudent:in (m/w/d) für (Social-Media-) Marketing",
+   "org": "Michelsen Gebäude- und Liegenschaftsmanagement GmbH",
+   "city": "Kiel",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/michelsen-gebaude-und-liegenschaftsmanagement-gmbh/werkstudentin-fur-social-media-marketing-kiel-492959",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Social Media Manager",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "99bd0bf4a2b7",
@@ -3953,7 +4135,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-14",
+   "posted": "2026-12-16",
    "team": "Remote",
    "mode": "Remote",
    "firstSeen": "2026-12-07"
@@ -3968,7 +4150,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-14",
+   "posted": "2026-12-16",
    "team": "Remote",
    "mode": "Remote",
    "firstSeen": "2026-12-07"
@@ -3983,7 +4165,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/web-developer-intern-voluntary-internship-up-to-3-months-berlin-118339",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-14",
+   "posted": "2026-12-16",
    "team": "Remote",
    "mode": "Remote",
    "firstSeen": "2026-12-15"
@@ -4045,36 +4227,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "0a3d5a78ba12",
-   "title": "Jura-Werkstudent:in Digital Growth & Website (m/w/d)",
-   "org": "Nulegal GmbH",
-   "city": "Potsdam",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/nulegal-gmbh/jura-werkstudentin-digital-growth-website-potsdam-54964",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Online Marketing",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "72ae38ae7f5e",
-   "title": "Jura-Werkstudent:in Research & Social Content (m/w/d)",
-   "org": "Nulegal GmbH",
-   "city": "Potsdam",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/nulegal-gmbh/jura-werkstudentin-research-social-content-potsdam-181201",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Social Media Manager",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "6b8c03d54eb5",
    "title": "Werkstudent (m/w/d) Security Operations Engineering",
    "org": "NVISO",
@@ -4087,21 +4239,6 @@
    "posted": "2026-12-11",
    "team": "IT Security",
    "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "e1ca18057076",
-   "title": "Werkstudent IT-System-Management / IT & Business (m/w/d)",
-   "org": "OctoGate IT Security Systems GmbH",
-   "city": "",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-486289",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Entwicklung",
-   "firstSeen": "2026-12-11",
-   "misses": 1
   },
   {
    "id": "4426c406186f",
@@ -4146,36 +4283,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "70506dcea1a2",
-   "title": "Werkstudent:in AI Workflow Architect (m/w/d) I Hybrid",
-   "org": "Palmer Hargreaves GmbH",
-   "city": "Cologne",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/palmer-hargreaves-gmbh/werkstudentin-ai-workflow-architect-i-hybrid-cologne-485516",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Software Development",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
-   "id": "3ec14d41bc3e",
-   "title": "Werkstudent (m/w/d) Controlling & Planung (für Partner- und Portfoliounternehmen)",
-   "org": "PAPA OSCAR Ventures",
-   "city": "Frankfurt",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Controlling",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "db63b274d51d",
    "title": "Werkstudent (gn) Deal Sourcing / Originiation",
    "org": "Paragon Partners GmbH",
@@ -4188,21 +4295,6 @@
    "posted": "2026-12-11",
    "team": "Paragon Partners",
    "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "c3aaeb0415e3",
-   "title": "Werkstudent:in (m/w/d) Redaktion",
-   "org": "Passion4Business GmbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/passion4business-gmbh/werkstudentin-redaktion-berlin-27121",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Marketing and Communication",
-   "firstSeen": "2026-12-08",
-   "misses": 1
   },
   {
    "id": "fbf2fa307972",
@@ -4219,21 +4311,6 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "2dc709df08f5",
-   "title": "Praktikum im Business Development (m/w/d)",
-   "org": "Pflegia",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/pflegia/praktikum-im-business-development-berlin-415984",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business Development",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "41db04430739",
    "title": "Praktikum im Customer Success Management (m/w/d)",
    "org": "Pflegia",
@@ -4245,21 +4322,7 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Recruitment and Selection",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "58445f2c94e0",
-   "title": "Growth & Operations Intern (m/f/d)",
-   "org": "Phlair",
-   "city": "München",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/phlair/growth-operations-intern-munchen-355877",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Commercial",
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-08",
    "misses": 1
   },
   {
@@ -4277,19 +4340,19 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "34c679fcf5e6",
-   "title": "Werkstudent Marketing & Eventmanagement (m/w/d) – ab sofort",
-   "org": "Placetel",
-   "city": "Cologne",
+   "id": "32053968b142",
+   "title": "Brand and Communications Associate (m/f/d)",
+   "org": "Planet A",
+   "city": "Berlin",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/placetel/werkstudent-marketing-eventmanagement-ab-sofort-cologne-73218",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Marketing Assistant",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Remote",
+   "mode": "Remote",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "f1d2f25407f0",
@@ -4320,21 +4383,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "2d8b05fe169b",
-   "title": "Werkstudent – Auftragsabwicklung, Export & Stammdatenmanagement (m/w/d)",
-   "org": "Quantum-Systems GmbH",
-   "city": "Gilching",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/werkstudent-auftragsabwicklung-export-stammdatenmanagement-gilching-415385",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Student & Early Professionals",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "9d32f2fdc499",
    "title": "Working Student - Software Engineering (m/f/d)",
    "org": "Quantum-Systems GmbH",
@@ -4346,7 +4394,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Student & Early Professionals",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "6363092b7a54",
@@ -4363,49 +4412,32 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "5444337ff9c6",
-   "title": "Finance Working Student (f/m/d)",
-   "org": "Quantumdiamonds",
-   "city": "Munich",
+   "id": "5db609bffee8",
+   "title": "Working Student – EMC/EMI Engineering (m/f/d)",
+   "org": "Quantum-Systems GmbH",
+   "city": "Gilching",
    "country": "germany",
    "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-working-student-munich-162965",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business",
-   "firstSeen": "2026-12-09",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Student & Early Professionals",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "6dc18e369ce0",
-   "title": "Marketing & Branding Intern (f/m/d)",
+   "id": "4bc6655b2737",
+   "title": "Data Science Intern (f/m/d)",
    "org": "Quantumdiamonds",
    "city": "Munich",
    "country": "germany",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/marketing-branding-intern-munich-350968",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-science-intern-munich-350261",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business",
-   "firstSeen": "2026-12-09",
-   "misses": 1
-  },
-  {
-   "id": "49d02a45a021",
-   "title": "Process Optimization Intern (f/m/d)",
-   "org": "Quantumdiamonds",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business",
-   "firstSeen": "2026-12-09",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Pre-Development",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "8646500d8a6d",
@@ -4419,7 +4451,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Product Development",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "d6e7f4bd07ed",
@@ -4433,20 +4466,6 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Pre-Development",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "79e2f29c667f",
-   "title": "RF Engineering Intern (f/m/d)",
-   "org": "Quantumdiamonds",
-   "city": "Munich",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/rf-engineering-intern-munich-272984",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Product Development",
    "firstSeen": "2026-12-09",
    "misses": 1
   },
@@ -4465,6 +4484,20 @@
    "firstSeen": "2026-12-11"
   },
   {
+   "id": "6904518148bf",
+   "title": "Fleet Reliability and Maintenance Working Student",
+   "org": "Qwello.eu",
+   "city": "Munich",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/fleet-reliability-and-maintenance-working-student-munich-bavaria-374854",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Operations",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "8fdcee5edc6c",
    "title": "Working Student KYC Operations (f/m/d)",
    "org": "raisin",
@@ -4476,7 +4509,8 @@
    "board": "germany",
    "posted": "2026-12-12",
    "team": "UK AML Operations",
-   "firstSeen": "2026-12-12"
+   "firstSeen": "2026-12-12",
+   "misses": 1
   },
   {
    "id": "fa52d7888bfe",
@@ -4533,7 +4567,8 @@
    "posted": "2026-12-09",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "3a3425160532",
@@ -4561,7 +4596,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "80082e12792d",
@@ -4592,19 +4628,18 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "b5c252eec7c9",
-   "title": "Wirtschaftsinformatiker Werkstudent (m/w/d) - 20 Stunden/ Woche",
-   "org": "Sammer Malereibetrieb GmbH",
-   "city": "München",
+   "id": "5ff6a0712b0a",
+   "title": "Pflichtpraktikum Influencer Marketing (w/m/d)",
+   "org": "rsa Media GmbH",
+   "city": "Berlin",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/sammer-malereibetrieb-gmbh/wirtschaftsinformatiker-werkstudent-20-stunden-woche-munchen-160459",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/rsa-media-gmbh/pflichtpraktikum-influencer-marketing-berlin-90958",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business Development",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Social Media Manager",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "741e8e07e0db",
@@ -4618,7 +4653,8 @@
    "board": "germany",
    "posted": "2026-12-14",
    "team": "Mergers & Acquisitions",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
   },
   {
    "id": "cb15238c7890",
@@ -4633,21 +4669,6 @@
    "posted": "2026-12-14",
    "team": "Social Media Manager",
    "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "a81b9c9bead5",
-   "title": "Working student (m/f/d) FICC Markets - Risk Advisory (Solutions)",
-   "org": "SEB",
-   "city": "Frankfurt",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/seb/working-student-ficc-markets-risk-advisory-solutions-frankfurt-am-main-318282",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "FICC Markets",
-   "firstSeen": "2026-12-08",
-   "misses": 1
   },
   {
    "id": "bc86a659dd78",
@@ -4689,7 +4710,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Marketing Assistant",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "811711c904f7",
@@ -4703,7 +4725,22 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Training",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
+  },
+  {
+   "id": "437a6d39317b",
+   "title": "Internship G2M (m/f/d)",
+   "org": "Sereact GmbH",
+   "city": "Stuttgart",
+   "country": "germany",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "G2M",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "42f69d4732d6",
@@ -4734,6 +4771,20 @@
    "firstSeen": "2026-12-11"
   },
   {
+   "id": "3b9c591786c2",
+   "title": "Werkstudent:in KI-Entwicklung und Automatisierung",
+   "org": "Sinus - Büro für Kommunikation GmbH",
+   "city": "Cologne",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/sinus-buro-fur-kommunikation-gmbh/werkstudentin-ki-entwicklung-und-automatisierung-cologne-455963",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Data Scientist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "9001f6fdd220",
    "title": "Working Student – Recruitment & Executive Support (All genders)",
    "org": "Skdse",
@@ -4745,7 +4796,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Talent Acquisition",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "c55f86830b3a",
@@ -4759,7 +4811,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "IT Security",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "bdff94bd8ce5",
@@ -4773,21 +4826,7 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Business Operations",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "448bd5167a7d",
-   "title": "Werkstudent*in Social Media Account Management (m/w/d)",
-   "org": "Storymachine GmbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/storymachine-gmbh/werkstudentin-social-media-account-management-berlin-485559",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Social Media Manager",
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-09",
    "misses": 1
   },
   {
@@ -4832,36 +4871,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "5244c5b2b78d",
-   "title": "Werkstudent:in Frontend-Entwicklung (w/m/d)",
-   "org": "Taxfix",
-   "city": "Stuttgart",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/werkstudentin-frontend-entwicklung-fellbach-499923",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-11",
-   "team": "Entwicklung",
-   "firstSeen": "2026-12-11",
-   "misses": 1
-  },
-  {
-   "id": "60b6908a6870",
-   "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)!",
-   "org": "TenMedia GmbH",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-446313",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Software Development",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "7b18ee328c19",
    "title": "Werkstudent:in Marketing (Brand & Content)",
    "org": "Tokura GmbH",
@@ -4873,7 +4882,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Social Media Manager",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "34fa3b419e74",
@@ -4888,22 +4898,6 @@
    "posted": "2026-12-10",
    "team": "Engineering",
    "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "832e225afc45",
-   "title": "Praktikum Influencer Marketing (m/w/d) (bezahlt)",
-   "org": "Tretmann",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/tretmann/praktikum-influencer-marketing-berlin-21555",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Remote",
-   "mode": "Remote",
-   "firstSeen": "2026-12-04",
-   "misses": 1
   },
   {
    "id": "96003e6c1cee",
@@ -4922,6 +4916,20 @@
    "detail": 1
   },
   {
+   "id": "12fdade387c2",
+   "title": "Werkstudent (m/w/d) Grafikdesign",
+   "org": "trolleymaker gmbh",
+   "city": "Karlsruhe",
+   "country": "germany",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.com/jobs/companies/trolleymaker-gmbh/werkstudent-grafikdesign-karlsruhe-400620",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Graphic Arts and Communication Design",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "07bc2cdd78bb",
    "title": "Werkstudent HR & Recruiting (m/w/d) TS24",
    "org": "TruckScout24",
@@ -4933,7 +4941,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Recruitment and Selection",
-   "firstSeen": "2026-12-07"
+   "firstSeen": "2026-12-07",
+   "misses": 1
   },
   {
    "id": "5b5a7bfc1092",
@@ -4947,7 +4956,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Software Development",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "e39e3c9efe8f",
@@ -4962,21 +4972,7 @@
    "posted": "2026-12-09",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "8723f26d6edb",
-   "title": "Werkstudent (m/w/d) – Executive Assistant / Founder's Associate",
-   "org": "VAYS Ventures GmbH",
-   "city": "Heidelberg",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/vays-ventures-gmbh/werkstudent-executive-assistant-founders-associate-heidelberg-298858",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Business Operations",
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-09",
    "misses": 1
   },
   {
@@ -5036,22 +5032,6 @@
    "firstSeen": "2026-12-13"
   },
   {
-   "id": "414ebd7ff99c",
-   "title": "Gründer:in im Inkubator für Klima und Gemeinwohl",
-   "org": "WE venture",
-   "city": "Berlin",
-   "country": "germany",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Remote",
-   "mode": "Remote",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "21d5f7e2338f",
    "title": "Werkstudent (m/w/d) People Function",
    "org": "Werfen GmbH",
@@ -5077,21 +5057,7 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Customer Service",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "b00c8820a45a",
-   "title": "Werkstudent (m/w/d)",
-   "org": "WerraEnergie GmbH",
-   "city": "Bad Salzungen",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-196251",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-10",
-   "team": "Werraenergie GmbH",
-   "firstSeen": "2026-12-10",
+   "firstSeen": "2026-12-09",
    "misses": 1
   },
   {
@@ -5109,20 +5075,18 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "3b4a2af4a215",
-   "title": "Werkstudent Content Creation (m/w/d)",
-   "org": "YZ Media",
-   "city": "Frankfurt",
+   "id": "a9add7c1e035",
+   "title": "Praktikum Business Development (m/w/d)",
+   "org": "WTE Charkos GmbH",
+   "city": "Hamburg",
    "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.com/jobs/companies/wte-charkos-gmbh/praktikum-business-development-hamburg-37138",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Remote",
-   "mode": "Remote",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Business Development",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "f4632c623909",
@@ -5151,7 +5115,8 @@
    "posted": "2026-12-09",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "bb9b46d679de",
@@ -5166,7 +5131,8 @@
    "posted": "2026-12-09",
    "team": "Remote",
    "mode": "Remote",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "76030577d568",
@@ -5181,21 +5147,6 @@
    "posted": "2026-12-14",
    "team": "Social Media Manager",
    "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "c9461b41dfa5",
-   "title": "Werkstudent Performance Marketing Manager (m/w/d)",
-   "org": "ZweiDigital GmbH",
-   "city": "Frankfurt",
-   "country": "germany",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/werkstudent-performance-marketing-manager-frankfurt-am-main-334065",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Online Marketing",
-   "firstSeen": "2026-12-07",
-   "misses": 1
   },
   {
    "id": "f6a333a12ade",
@@ -5263,21 +5214,6 @@
    "detail": 1
   },
   {
-   "id": "d35e244ec6e0",
-   "title": "Meewerk- en Afstudeerstage Organisatie & Communicatie",
-   "org": "BAS Group",
-   "city": "Veghel",
-   "country": "netherlands",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bas-group/meewerk-en-afstudeerstage-organisatie-communicatie-veghel-81832",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "HR & Finance",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "e26180088bd7",
    "title": "Meewerkstage IT",
    "org": "BAS Group",
@@ -5289,7 +5225,22 @@
    "board": "germany",
    "posted": "2026-12-11",
    "team": "Product & Tech",
-   "firstSeen": "2026-12-11"
+   "firstSeen": "2026-12-11",
+   "misses": 1
+  },
+  {
+   "id": "677686dac29e",
+   "title": "Meewerkstage IT",
+   "org": "BAS Group",
+   "city": "Veghel",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/bas-group/meewerkstage-it-veghel-90497",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Product & Tech",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "599af05a0d58",
@@ -5317,21 +5268,7 @@
    "board": "germany",
    "posted": "2026-12-12",
    "team": "Manufacturing Engineering",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "0472101311ea",
-   "title": "Werkstudent Productontwikkeling (L&D)",
-   "org": "BHV.NL",
-   "city": "Nijmegen",
-   "country": "netherlands",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bhvnl/werkstudent-productontwikkeling-ld-nijmegen-23679",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Training",
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-12",
    "misses": 1
   },
   {
@@ -5389,6 +5326,20 @@
    "posted": "2026-12-14",
    "team": "Afstudeerstage",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "fde7de761b4d",
+   "title": "Meeloopstage Marketing & Employer Branding",
+   "org": "Centric",
+   "city": "Gouda",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/centric/meeloopstage-marketing-employer-branding-gouda-375176",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Stage",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "f8c97b677587",
@@ -5465,6 +5416,20 @@
    "detail": 1
   },
   {
+   "id": "84b769722b90",
+   "title": "Afstudeerstage: marketing & arbeidsmarktcommunicatie",
+   "org": "DPD",
+   "city": "Eindhoven",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dpd/afstudeerstage-marketing-arbeidsmarktcommunicatie-eindhoven-330467",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Studenten/starters",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "5a11dd8f5ac2",
    "title": "Stage Marketing & Content",
    "org": "DPG Media",
@@ -5532,7 +5497,8 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Heyma",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
    "id": "bf8f0db9734c",
@@ -5546,22 +5512,92 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Bouw en Vastgoed Utrecht",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
-   "id": "d6e93bfb66f7",
-   "title": "Stage bedrijfsadministratie - office and management support",
+   "id": "56793966f91b",
+   "title": "Afstudeerstage bouwkunde: BIM",
    "org": "Dura Vermeer",
-   "city": "Rotterdam",
+   "city": "'s Hertogenbosch",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bedrijfsadministratie-office-and-management-support-rotterdam-307528",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/afstudeerstage-bouwkunde-bim-s-hertogenbosch-220394",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Bouw en Vastgoed Rotterdam",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Bouw en Vastgoed Den Bosch",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "2b8ed6f09d50",
+   "title": "Afstudeerstage civiele techniek",
+   "org": "Dura Vermeer",
+   "city": "'s Hertogenbosch",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/afstudeerstage-civiele-techniek-s-hertogenbosch-96042",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Infra Regionale Projecten Zuid Oost",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "011a86068263",
+   "title": "Stage Bouwkunde - regio Groningen",
+   "org": "Dura Vermeer",
+   "city": "Groningen",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bouwkunde-regio-groningen-33382",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Bouw en Vastgoed Hengelo",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "94aed457f246",
+   "title": "Stage Bouwkunde - regio Nijmegen",
+   "org": "Dura Vermeer",
+   "city": "Nijmegen",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bouwkunde-regio-nijmegen-241218",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Bouw en Vastgoed Hengelo",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "bb7a9a2e3536",
+   "title": "Stage Bouwkunde - regio Twente",
+   "org": "Dura Vermeer",
+   "city": "Hengelo",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bouwkunde-regio-twente-hengelo-430816",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Bouw en Vastgoed Hengelo",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "6e2fc11d655f",
+   "title": "Stage Bouwkunde - regio Zwolle",
+   "org": "Dura Vermeer",
+   "city": "Zwolle",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bouwkunde-regio-zwolle-193845",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Bouw en Vastgoed Hengelo",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "2fba6270c3c3",
@@ -5575,22 +5611,151 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Bouw en Vastgoed Utrecht",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
-   "id": "a64f64535fb6",
-   "title": "Stage Sales & Hospitality Management | Amsterdam mbo/hbo/wo",
-   "org": "Flagship Amsterdam",
-   "city": "Amsterdam",
+   "id": "49f3509037fd",
+   "title": "Afstudeerstage Informatica",
+   "org": "Friday Recruitment",
+   "city": "Zwolle",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/flagship-amsterdam/stage-sales-hospitality-management-amsterdam-mbo-hbo-wo-233059",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-informatica-zwolle-222784",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Kantoor",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "db3a689653af",
+   "title": "Afstudeerstage Interne Automatisering",
+   "org": "Friday Recruitment",
+   "city": "Harderwijk",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-interne-automatisering-harderwijk-407455",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "1ef550cd2030",
+   "title": "Afstudeerstage Maintenance Processen en Data",
+   "org": "Friday Recruitment",
+   "city": "Harderwijk",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-maintenance-processen-en-data-harderwijk-492745",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "30938887638a",
+   "title": "Afstudeerstage Predictive Maintenance",
+   "org": "Friday Recruitment",
+   "city": "Harderwijk",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-predictive-maintenance-harderwijk-227386",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f9d3244f819b",
+   "title": "Afstudeerstage Product Improvement",
+   "org": "Friday Recruitment",
+   "city": "Harderwijk",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-product-improvement-harderwijk-188236",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "74533c5ffe6c",
+   "title": "Meewerkstage Kennisdeling en Instructievideo",
+   "org": "Friday Recruitment",
+   "city": "Epe",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/meewerkstage-kennisdeling-en-instructievideo-epe-483108",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "57d94b75b68a",
+   "title": "Onderzoeks- of Afstudeerstage Opleidingsplan Service Engineers",
+   "org": "Friday Recruitment",
+   "city": "Epe",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/onderzoeks-of-afstudeerstage-opleidingsplan-service-engineers-epe-270923",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "dacc520ebf28",
+   "title": "Onderzoeksstage Digital Style Guide",
+   "org": "Friday Recruitment",
+   "city": "Epe",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/onderzoeksstage-digital-style-guide-epe-234581",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "babad2560824",
+   "title": "Stage ICT Support",
+   "org": "Friday Recruitment",
+   "city": "Emmeloord",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/stage-ict-support-emmeloord-112309",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "15cefbdc0ca8",
+   "title": "Stage of Afstudeerstage Bouwkunde",
+   "org": "Friday Recruitment",
+   "city": "Nunspeet",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/stage-of-afstudeerstage-bouwkunde-nunspeet-340486",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "d0ccd3be54a7",
+   "title": "Stage of Afstudeerstage ICT Development",
+   "org": "Friday Recruitment",
+   "city": "Harderwijk",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/stage-of-afstudeerstage-ict-development-harderwijk-83602",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "239ae355281a",
@@ -5604,7 +5769,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Leren bij Hegeman",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "92067e55aa96",
@@ -5618,7 +5784,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Leren bij Hegeman",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "9ca48d7051a5",
@@ -5634,7 +5801,8 @@
    "ref": "8420636",
    "firstSeen": "2026-11-27",
    "team": "Menu + Culinary",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "30a83e9d9a17",
@@ -5669,21 +5837,6 @@
    "detail": 1
   },
   {
-   "id": "3138effd08bd",
-   "title": "Meewerk Stage Marketing & Communicatie",
-   "org": "Heras B.V.",
-   "city": "Oirschot",
-   "country": "netherlands",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-114526",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-10",
-   "team": "Stage",
-   "firstSeen": "2026-12-10",
-   "misses": 1
-  },
-  {
    "id": "e4b148330bf3",
    "title": "Meewerk Stage Marketing & Communicatie",
    "org": "Heras B.V.",
@@ -5709,7 +5862,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Digital Commerce",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "7cc640b811ea",
@@ -5862,7 +6016,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Operations",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "408e4bad425f",
@@ -5879,6 +6034,20 @@
    "firstSeen": "2026-12-12"
   },
   {
+   "id": "a7e6567c9b26",
+   "title": "Afstudeerstage AI in de energietransitie",
+   "org": "Movares",
+   "city": "Utrecht",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/movares/afstudeerstage-ai-in-de-energietransitie-utrecht-60846",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Energie: Nationaal Energie Systeem",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "951d3e363e91",
    "title": "Stage Content & SEO",
    "org": "My Jewellery",
@@ -5890,7 +6059,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Stages",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "0d2b8eb9b03a",
@@ -5935,34 +6105,18 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "d40cb7cae315",
-   "title": "Stage Commercial Operations",
-   "org": "P1 Travel",
-   "city": "Leiden",
+   "id": "c69c968e3640",
+   "title": "Web developer intern",
+   "org": "Pluxbox BV",
+   "city": "Hilversum",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/p1-travel/stage-commercial-operations-leiden-213005",
+   "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Stage",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "3fcc6289937f",
-   "title": "Werkstudent IT",
-   "org": "P1 Travel",
-   "city": "Leiden",
-   "country": "netherlands",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.nl/jobs/companies/p1-travel/werkstudent-it-leiden-364557",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "IT",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Web Development",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "d86697c08786",
@@ -5990,7 +6144,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Amsterdam",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "cf2c96bd8cb8",
@@ -6007,19 +6162,18 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "d4dc2eeda071",
-   "title": "IT Internship - AI Engineer (IP-Networks Routing)",
-   "org": "Swisscom",
-   "city": "Rotterdam",
+   "id": "3005b773188e",
+   "title": "Werkstudent Fleet Support",
+   "org": "Teampicnic",
+   "city": "Amsterdam",
    "country": "netherlands",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-ai-engineer-ip-networks-routing-rotterdam-293992",
+   "kind": "Working student",
+   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/werkstudent-fleet-support-amsterdam-367145",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-11",
-   "team": "IT & DevOps",
-   "firstSeen": "2026-12-11",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Students",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "dbed7b537087",
@@ -6033,7 +6187,8 @@
    "board": "germany",
    "posted": "2026-12-08",
    "team": "Students",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "aae56f97f671",
@@ -6078,34 +6233,32 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "1b999e27adaa",
-   "title": "Data Sourcing Intern",
-   "org": "Tomtom",
+   "id": "40db0fd27a5c",
+   "title": "Stage Marketing | Content @ Urban Arrow",
+   "org": "Urban Arrow",
    "city": "Amsterdam",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/data-sourcing-intern-amsterdam-the-netherlands-392404",
+   "url": "https://www.arbeitnow.nl/jobs/companies/urban-arrow/stage-marketing-content-at-urban-arrow-amsterdam-220576",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "C&P Strategic Partnerships",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Stage",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "eb60520e3d7f",
-   "title": "Talent Acquisition Internship",
-   "org": "Tomtom",
+   "id": "685244688aae",
+   "title": "Stage Marketing | Events @ Urban Arrow",
+   "org": "Urban Arrow",
    "city": "Amsterdam",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/talent-acquisition-internship-amsterdam-the-netherlands-366671",
+   "url": "https://www.arbeitnow.nl/jobs/companies/urban-arrow/stage-marketing-events-at-urban-arrow-amsterdam-71045",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-07",
-   "team": "HR",
-   "firstSeen": "2026-12-07",
-   "misses": 1
+   "posted": "2026-12-16",
+   "team": "Stage",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "0687e60395d0",
@@ -6120,21 +6273,6 @@
    "posted": "2026-12-12",
    "team": "Studentstagiaire",
    "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "bf37a30df2fd",
-   "title": "Werkstudent Marketing & Communicatie",
-   "org": "VBK",
-   "city": "Utrecht",
-   "country": "netherlands",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vbk/werkstudent-marketing-communicatie-utrecht-76918",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Business Services",
-   "firstSeen": "2026-12-07",
-   "misses": 1
   },
   {
    "id": "0bd94a8dcdfc",
@@ -6176,6 +6314,20 @@
    "posted": "2026-12-12",
    "team": "Stage",
    "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "6c44e15ba819",
+   "title": "Stage CAD Tekenaar en Werkvoorbereider Installatietechniek | Regio Woerden",
+   "org": "VDK Groep B.V.",
+   "city": "Nieuwerbrug aan den Rijn",
+   "country": "netherlands",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/stage-cad-tekenaar-en-werkvoorbereider-installatietechniek-regio-woerden-nieuwerbrug-aan-den-rijn-91331",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-16",
+   "team": "Engineering & Ontwerp",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "ebe75e7141fb",
@@ -6248,19 +6400,18 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "7d9dd4841c38",
-   "title": "Afstuderen Artificial Intelligence: Ontwikkel de AI-generator voor Account Business Reviews",
+   "id": "20c42162b40e",
+   "title": "Afstuderen: Integratie van machine data voor resourceplanning",
    "org": "Voortman Steel Machinery",
    "city": "Rijssen",
    "country": "netherlands",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/afstuderen-artificial-intelligence-ontwikkel-de-ai-generator-voor-account-business-reviews-rijssen-214681",
+   "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/afstuderen-integratie-van-machine-data-voor-resourceplanning-rijssen-344695",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
+   "posted": "2026-12-16",
    "team": "Stage & Afstuderen",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5e38c19d0890",
@@ -6277,21 +6428,6 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "a9b546af3bcc",
-   "title": "Stage Mechatronica: EPLAN Fluid",
-   "org": "Voortman Steel Machinery",
-   "city": "Rijssen",
-   "country": "netherlands",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/stage-mechatronica-eplan-fluid-rijssen-89785",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Stage & Afstuderen",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "e3627c2bda20",
    "title": "Stage Projectmanagement",
    "org": "Weeztix BV",
@@ -6303,7 +6439,8 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Internships",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
    "id": "11831399979d",
@@ -6317,7 +6454,8 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Internships",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
    "id": "bee23947a85d",
@@ -6331,23 +6469,6 @@
    "board": "germany",
    "posted": "2026-12-15",
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "75d910f7294a",
-   "title": "Ground Systems Engineering Intern",
-   "org": "Rocket Lab",
-   "city": "Auckland",
-   "country": "new-zealand",
-   "kind": "Internship",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7821140003",
-   "source": "greenhouse",
-   "board": "rocketlab",
-   "posted": "2026-08-02",
-   "ref": "7821140003",
-   "firstSeen": "2026-11-14",
-   "team": "2260 Ground Systems Engineering",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "cbb07d1493b3",
@@ -6411,23 +6532,6 @@
    "firstSeen": "2026-11-14",
    "team": "8548 Payins - Eng",
    "detail": 1
-  },
-  {
-   "id": "ce0a64292afe",
-   "title": "Integration Reliability Engineer Intern, Technical Operations",
-   "org": "Stripe",
-   "city": "",
-   "country": "singapore",
-   "kind": "Internship",
-   "url": "https://stripe.com/jobs/search?gh_jid=8186367",
-   "source": "greenhouse",
-   "board": "stripe",
-   "posted": "2026-09-22",
-   "ref": "8186367",
-   "firstSeen": "2026-11-14",
-   "team": "8548 Payins - Eng",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "e7c181ff5a5a",
@@ -6583,7 +6687,8 @@
    "board": "sweden",
    "posted": "2026-11-18",
    "deadline": "2027-01-31",
-   "firstSeen": "2026-11-19"
+   "firstSeen": "2026-11-19",
+   "misses": 1
   },
   {
    "id": "47f9eb9a7313",
@@ -6597,7 +6702,8 @@
    "board": "sweden",
    "posted": "2026-12-14",
    "deadline": "2027-01-31",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
   },
   {
    "id": "7db986088ebe",
@@ -6611,7 +6717,8 @@
    "board": "sweden",
    "posted": "2026-12-14",
    "deadline": "2027-01-31",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
   },
   {
    "id": "c014f5303b35",
@@ -6653,7 +6760,8 @@
    "board": "sweden",
    "posted": "2026-11-21",
    "deadline": "2027-01-01",
-   "firstSeen": "2026-11-21"
+   "firstSeen": "2026-11-21",
+   "misses": 1
   },
   {
    "id": "c2b6a3aa1435",
@@ -6667,7 +6775,8 @@
    "board": "sweden",
    "posted": "2026-12-08",
    "deadline": "2027-03-31",
-   "firstSeen": "2026-12-08"
+   "firstSeen": "2026-12-08",
+   "misses": 1
   },
   {
    "id": "dac1fe2fbe52",
@@ -6709,7 +6818,8 @@
    "board": "sweden",
    "posted": "2026-12-07",
    "deadline": "2027-03-31",
-   "firstSeen": "2026-12-07"
+   "firstSeen": "2026-12-07",
+   "misses": 1
   },
   {
    "id": "9bd29063f1ab",
@@ -6723,7 +6833,8 @@
    "board": "sweden",
    "posted": "2026-12-14",
    "deadline": "2027-02-13",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
   },
   {
    "id": "1eeead01538c",
@@ -6737,7 +6848,8 @@
    "board": "sweden",
    "posted": "2026-12-15",
    "deadline": "2027-02-26",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
   },
   {
    "id": "16edf53414b1",
@@ -6751,7 +6863,22 @@
    "board": "sweden",
    "posted": "2026-12-15",
    "deadline": "2027-02-26",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "misses": 1
+  },
+  {
+   "id": "1b823e3b110b",
+   "title": "Praktik inom löneadministratör med möjlighet till anställning",
+   "org": "WeeDoo Works AB",
+   "city": "Sollentuna",
+   "country": "sweden",
+   "kind": "Internship",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861428",
+   "source": "jobtech",
+   "board": "sweden",
+   "posted": "2026-12-16",
+   "deadline": "2027-02-26",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "939d896c1dbd",
@@ -6786,21 +6913,6 @@
    "detail": 1
   },
   {
-   "id": "d9b97cf29476",
-   "title": "GroupCo - GTM working student",
-   "org": "Ariesglobal",
-   "city": "London",
-   "country": "uk",
-   "kind": "Working student",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ariesglobal/groupco-gtm-working-student-london-118563",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Group Companies",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
    "id": "7eac8684a00f",
    "title": "Software Engineering Intern (2027 Start) - London",
    "org": "Databricks",
@@ -6831,36 +6943,6 @@
    "firstSeen": "2026-11-19",
    "team": "EMEA Engineering",
    "detail": 1
-  },
-  {
-   "id": "c45f29031727",
-   "title": "2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London",
-   "org": "Ekimetrics",
-   "city": "London",
-   "country": "uk",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ekimetrics/2027-internship-6-months-data-science-marketing-effectiveness-london-481557",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Data Science & AI",
-   "firstSeen": "2026-12-08",
-   "misses": 1
-  },
-  {
-   "id": "53b96ad5ab8b",
-   "title": "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
-   "org": "Ekimetrics",
-   "city": "London",
-   "country": "uk",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ekimetrics/2027-summer-internship-july-to-dec-6-months-data-science-marketing-effectiveness-london-146252",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Data Science & AI",
-   "firstSeen": "2026-12-08",
-   "misses": 1
   },
   {
    "id": "482ca4d3481b",
@@ -6895,21 +6977,6 @@
    "detail": 1
   },
   {
-   "id": "4af54f62b326",
-   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
-   "org": "Keyrock",
-   "city": "London",
-   "country": "uk",
-   "kind": "Internship",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-london-111468",
-   "source": "arbeitnow",
-   "board": "germany",
-   "posted": "2026-12-07",
-   "team": "Trading & Research",
-   "firstSeen": "2026-12-07",
-   "misses": 1
-  },
-  {
    "id": "886583881148",
    "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
    "org": "Keyrock",
@@ -6921,7 +6988,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Trading & Research",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "72dd0961ad4e",
@@ -7098,6 +7166,22 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "cb97d9d7108b",
+   "title": "Software Engineering Internship - London",
+   "org": "Samsara",
+   "city": "London",
+   "country": "uk",
+   "kind": "Internship",
+   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+   "source": "greenhouse",
+   "board": "samsara",
+   "posted": "2026-08-03",
+   "ref": "8082093",
+   "detail": 1,
+   "team": "CTO",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "a6f546da536a",
    "title": "Software Engineer Intern, Agent (London 2027)",
    "org": "Sierra",
@@ -7109,7 +7193,8 @@
    "board": "germany",
    "posted": "2026-12-09",
    "team": "Early Career",
-   "firstSeen": "2026-12-09"
+   "firstSeen": "2026-12-09",
+   "misses": 1
   },
   {
    "id": "ee5b610bdd88",
@@ -7155,7 +7240,8 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Simulation",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
    "id": "146696c69912",
@@ -7169,22 +7255,50 @@
    "board": "germany",
    "posted": "2026-12-10",
    "team": "Simulation",
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-10",
+   "misses": 1
   },
   {
-   "id": "c77498d9ffa6",
-   "title": "Software Engineer, Data Search (Internship)",
-   "org": "Woven By Toyota",
+   "id": "482a2671093f",
+   "title": "Atomistic ML Intern",
+   "org": "Zenithon",
    "city": "London",
    "country": "uk",
    "kind": "Internship",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/software-engineer-data-search-internship-london-143097",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zenithon/atomistic-ml-intern-london-84701",
    "source": "arbeitnow",
    "board": "germany",
-   "posted": "2026-12-08",
-   "team": "Cloud and Data Engineering",
-   "firstSeen": "2026-12-08",
-   "misses": 1
+   "posted": "2026-12-15",
+   "team": "Technical Team",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "f71f090bcea5",
+   "title": "ML for PDEs Intern",
+   "org": "Zenithon",
+   "city": "London",
+   "country": "uk",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zenithon/ml-for-pdes-intern-london-280137",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Technical Team",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "3a36c32f4251",
+   "title": "Product Engineering Intern",
+   "org": "Zenithon",
+   "city": "London",
+   "country": "uk",
+   "kind": "Internship",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zenithon/product-engineering-intern-london-208581",
+   "source": "arbeitnow",
+   "board": "germany",
+   "posted": "2026-12-15",
+   "team": "Technical Team",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "a1d2e16c0895",
@@ -7318,24 +7432,6 @@
    "detail": 1
   },
   {
-   "id": "3f12b18f6b1c",
-   "title": "Acceleration Programs Intern",
-   "org": "Coinbase",
-   "city": "",
-   "country": "usa",
-   "kind": "Internship",
-   "url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363",
-   "source": "greenhouse",
-   "board": "coinbase",
-   "posted": "2026-09-08",
-   "ref": "8175363",
-   "firstSeen": "2026-11-14",
-   "team": "Internships & Emerging Talent Positions",
-   "pay": "USD 40 / hour",
-   "detail": 1,
-   "misses": 1
-  },
-  {
    "id": "923eafc251f6",
    "title": "Accounting Intern",
    "org": "Coinbase",
@@ -7368,42 +7464,6 @@
    "team": "Internships & Emerging Talent Positions",
    "pay": "USD 50 / hour",
    "detail": 1
-  },
-  {
-   "id": "168af3c8f0a2",
-   "title": "Business Controller Intern",
-   "org": "Coinbase",
-   "city": "",
-   "country": "usa",
-   "kind": "Internship",
-   "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
-   "source": "greenhouse",
-   "board": "coinbase",
-   "posted": "2026-09-08",
-   "ref": "8175366",
-   "firstSeen": "2026-11-14",
-   "team": "Internships & Emerging Talent Positions",
-   "pay": "USD 40 / hour",
-   "detail": 1,
-   "misses": 1
-  },
-  {
-   "id": "21c9faace660",
-   "title": "Employee and Workplace Experience Intern",
-   "org": "Coinbase",
-   "city": "",
-   "country": "usa",
-   "kind": "Internship",
-   "url": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429",
-   "source": "greenhouse",
-   "board": "coinbase",
-   "posted": "2026-09-08",
-   "ref": "8175429",
-   "firstSeen": "2026-11-14",
-   "team": "Internships & Emerging Talent Positions",
-   "pay": "USD 40 / hour",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "cd1afc1aaa01",
@@ -7454,7 +7514,8 @@
    "firstSeen": "2026-11-14",
    "team": "Internships & Emerging Talent Positions",
    "pay": "USD 50 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "1690551a2ac3",
@@ -7924,7 +7985,8 @@
    "firstSeen": "2026-11-14",
    "team": "Intern",
    "pay": "USD 86,528–123,552 / week",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "9900cb9f080a",
@@ -8497,7 +8559,8 @@
    "ref": "8334884",
    "firstSeen": "2026-11-14",
    "team": "University Sales",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "801705c6a6a8",
@@ -8593,7 +8656,8 @@
    "ref": "8334878",
    "firstSeen": "2026-11-14",
    "team": "University Sales",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "6ce03f6da3b8",
@@ -9141,10 +9205,10 @@
    "board": "robinhood",
    "posted": "2026-09-14",
    "ref": "8142961",
-   "detail": 1,
+   "firstSeen": "2026-12-15",
    "team": "ENG Executive Office",
    "pay": "USD 60 / hour",
-   "firstSeen": "2026-12-15"
+   "detail": 1
   },
   {
    "id": "b53daad1cde2",
@@ -9281,23 +9345,6 @@
    "team": "1550 Government Operations",
    "pay": "USD 22 / day",
    "detail": 1
-  },
-  {
-   "id": "7c82ed4ecf9f",
-   "title": "Ground Systems Engineering Intern Spring 2027",
-   "org": "Rocket Lab",
-   "city": "Stennis Space Center",
-   "country": "usa",
-   "kind": "Internship",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
-   "source": "greenhouse",
-   "board": "rocketlab",
-   "posted": "2026-10-12",
-   "ref": "8007204003",
-   "firstSeen": "2026-11-14",
-   "team": "2246 Neutron - Stennis",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "373916b3397c",
@@ -9482,7 +9529,8 @@
    "firstSeen": "2026-11-14",
    "team": "4015 USA Space Systems",
    "pay": "USD 28 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "87915380e926",
@@ -9566,7 +9614,8 @@
    "firstSeen": "2026-12-01",
    "team": "4015 USA Space Systems",
    "pay": "USD 28 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "d5c074c3fe73",
@@ -9600,24 +9649,6 @@
    "firstSeen": "2026-11-14",
    "team": "3635 USA Security",
    "detail": 1
-  },
-  {
-   "id": "cd3a56e6c230",
-   "title": "Supply Chain Intern",
-   "org": "Rocket Lab",
-   "city": "Long Beach",
-   "country": "usa",
-   "kind": "Internship",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984786003",
-   "source": "greenhouse",
-   "board": "rocketlab",
-   "posted": "2026-10-05",
-   "ref": "7984786003",
-   "firstSeen": "2026-11-14",
-   "team": "2652 USA Supply Chain",
-   "pay": "USD 25 / hour",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "a4151c31bb90",
@@ -9801,7 +9832,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "d5ebd326c557",
@@ -9818,7 +9850,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "ca48d4b3212e",
@@ -9835,7 +9868,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "3167a21484db",
@@ -9852,7 +9886,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "1b99a15b4eca",
@@ -9869,7 +9904,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "a2f40f817df3",
@@ -9886,7 +9922,8 @@
    "firstSeen": "2026-11-14",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "a077a4daeb5d",
@@ -9903,7 +9940,8 @@
    "firstSeen": "2026-11-18",
    "team": "Account Development Representative",
    "pay": "USD 21.70 / hour",
-   "detail": 1
+   "detail": 1,
+   "misses": 1
   },
   {
    "id": "d50105e8f637",
@@ -9921,24 +9959,6 @@
    "team": "Hardware Engineering",
    "pay": "USD 35–58 / year",
    "detail": 1
-  },
-  {
-   "id": "3ec331b35ad3",
-   "title": "Product Design (Mechanical Engineering) Co-Op",
-   "org": "Samsara",
-   "city": "San Francisco",
-   "country": "usa",
-   "kind": "Co-op",
-   "url": "https://www.samsara.com/company/careers/roles/8214590?gh_jid=8214590",
-   "source": "greenhouse",
-   "board": "samsara",
-   "posted": "2026-11-15",
-   "ref": "8214590",
-   "firstSeen": "2026-11-15",
-   "team": "Hardware Engineering",
-   "pay": "USD 35–58 / year",
-   "detail": 1,
-   "misses": 1
   },
   {
    "id": "d33cede02d05",
@@ -10599,7 +10619,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "gradconnection-au",
@@ -10610,7 +10630,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "handshake",
@@ -10621,7 +10641,7 @@
    ],
    "note": "Open to students of partner universities. Sign in through your university.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "simplify",
@@ -10632,7 +10652,7 @@
    ],
    "note": "Internship and new-graduate listings.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "wayup",
@@ -10643,7 +10663,7 @@
    ],
    "note": "Internships and entry-level jobs.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "ripplematch",
@@ -10654,7 +10674,7 @@
    ],
    "note": "Early-career roles.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "wellfound",
@@ -10665,7 +10685,7 @@
    ],
    "note": "Start-up jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "prospects",
@@ -10676,7 +10696,7 @@
    ],
    "note": "Graduate jobs, internships and placements.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "targetjobs",
@@ -10687,7 +10707,7 @@
    ],
    "note": "Graduate jobs, internships and placements.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "brightnetwork",
@@ -10698,7 +10718,7 @@
    ],
    "note": "Early-career roles.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "ratemyplacement",
@@ -10709,7 +10729,7 @@
    ],
    "note": "Industrial placements and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "jobbank-youth",
@@ -10720,7 +10740,7 @@
    ],
    "note": "Government of Canada student and youth jobs.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "talentegg",
@@ -10731,7 +10751,7 @@
    ],
    "note": "Student and graduate jobs, many co-op.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "magnet",
@@ -10743,7 +10763,7 @@
    ],
    "note": "Student and graduate opportunities.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "gradireland",
@@ -10754,7 +10774,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "prosple-ie",
@@ -10765,7 +10785,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "irishjobs",
@@ -10787,7 +10807,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "prosple-nz",
@@ -10798,7 +10818,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "summer-of-tech",
@@ -10809,7 +10829,7 @@
    ],
    "note": "IT and design internships in New Zealand.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "make-it-in-germany",
@@ -10820,7 +10840,7 @@
    ],
    "note": "German government portal for working in Germany.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "arbeitnow",
@@ -10831,7 +10851,7 @@
    ],
    "note": "Job board with English-language roles.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "studentjob-de",
@@ -10842,7 +10862,7 @@
    ],
    "note": "Student jobs, internships and working-student roles.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "stellenwerk",
@@ -10853,7 +10873,7 @@
    ],
    "note": "Student and graduate jobs.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "wttj",
@@ -10864,7 +10884,7 @@
    ],
    "note": "Jobs and internships, with language and contract filters.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "jobteaser",
@@ -10876,7 +10896,7 @@
    ],
    "note": "Career platform used by many universities.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "welcome-to-nl",
@@ -10887,7 +10907,7 @@
    ],
    "note": "Dutch portal for international talent.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "studentjob-nl",
@@ -10898,7 +10918,7 @@
    ],
    "note": "Student jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "undutchables",
@@ -10909,7 +10929,7 @@
    ],
    "note": "Jobs for international candidates.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "internsg",
@@ -10920,7 +10940,7 @@
    ],
    "note": "Internship listings in Singapore.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "glints",
@@ -10932,7 +10952,7 @@
    ],
    "note": "Jobs and internships in South-East Asia.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "mycareersfuture",
@@ -10943,7 +10963,7 @@
    ],
    "note": "Many roles are for citizens and permanent residents. Check each listing.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "oliv",
@@ -10954,7 +10974,7 @@
    ],
    "note": "Built for students and fresh graduates in the UAE.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "bayt",
@@ -10964,8 +10984,8 @@
     "uae"
    ],
    "note": "Jobs board for the Middle East.",
-   "ok": true,
-   "checked": "2026-12-15"
+   "ok": false,
+   "checked": null
   },
   {
    "id": "gulftalent",
@@ -10976,7 +10996,7 @@
    ],
    "note": "Jobs board for the Gulf.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "hiredly",
@@ -10987,7 +11007,7 @@
    ],
    "note": "Junior roles and internships in Malaysia.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "jobstreet-my",
@@ -10998,7 +11018,7 @@
    ],
    "note": "Jobs board.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "academicwork",
@@ -11009,7 +11029,7 @@
    ],
    "note": "Jobs for students and graduates in Sweden.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "platsbanken",
@@ -11020,7 +11040,7 @@
    ],
    "note": "Sweden's public job board. Many of its listings appear in our search.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "graduateland",
@@ -11032,7 +11052,7 @@
    ],
    "note": "Graduate jobs and internships.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "finn-job",
@@ -11043,7 +11063,7 @@
    ],
    "note": "Norway's largest job board.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "arbeidsplassen",
@@ -11054,7 +11074,7 @@
    ],
    "note": "Norway's public job board.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "eures",
@@ -11070,7 +11090,7 @@
    ],
    "note": "European Union job portal.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   {
    "id": "iaeste",
@@ -11081,7 +11101,7 @@
    ],
    "note": "Course-related technical internships arranged through national committees.",
    "ok": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   }
  ]
 }
